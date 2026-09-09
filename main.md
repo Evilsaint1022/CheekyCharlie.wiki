@@ -1,4 +1,4 @@
-# 🌿 CheekyCharlie Wiki 🌿
+### 🌿 CheekyCharlie Wiki Home 🌿
 
 Welcome to **CheekyCharlie**, a modular Discord bot built as a fun hobby project.
 
