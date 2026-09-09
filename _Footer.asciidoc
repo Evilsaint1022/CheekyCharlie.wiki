@@ -1,4 +1,4 @@
-🌿 CheekyCharlie Wiki Home 🌿 
+## 🌿 CheekyCharlie Wiki Home 🌿 
 
 Welcome to **CheekyCharlie** - a modular Discord bot built as a fun hobby project!  
 This bot is completely open-source to promote transparency and inspire others to create their own bots.
@@ -7,30 +7,11 @@ I got tired of relying on bots that constantly went offline or became unusable, 
 
 ***We are hoping to find more devolopers as passionate about the project as we are.***
 
-(This project uses dotdatabase made by NZ-Linix)  
-https://github.com/NZ-Linix/dotdatabase  
+- 🌿・**Status:** `Active`
+- 🌿・**License:** `MIT`
+- 🌿・**Platform:** `Raspberry Pi`
+- 🌿・**Prefix:** `?`
 
-〉**This code is free to use.**  
-〉**Currently Running on a Rasberry Pi**  
-〉**Created by Evilsaint1022 (Owner, Developer) & NZ-Linix (Owner, Developer)**  
-
-<h2> 🌿 <ins>Discord Support Server</ins> 🌿 </h2>
-
-**If you need help with the bot or the code or want to report a bug, feel free to DM us on Discord:**  
-`@evilsaint1022` & `@nz_linix`  
-
-🔗・[Support Server Invite Link](https://discord.com/invite/3gtJ33cZDH)
-
-> **Status:** Active  
-> **License:** MIT  
-> **Platform:** Raspberry Pi  
-> **Prefix:** `?`
-
-## 🚀 Getting Started
+## 🌿 Getting Started 🌿
 
 CheekyCharlie supports both **Application Commands** (`/`) and **Prefix Commands** (`?`).
-
-Use:
-
-```text
-/help
