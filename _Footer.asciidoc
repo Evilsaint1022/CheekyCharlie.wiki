@@ -12,6 +12,4 @@ I got tired of relying on bots that constantly went offline or became unusable, 
 - 🌿・**Platform:** `Raspberry Pi`
 - 🌿・**Prefix:** `?`
 
-## 🌿 Getting Started 🌿
-
 _CheekyCharlie supports both **Application Commands** (`/`) and **Prefix Commands** (`?`)._
