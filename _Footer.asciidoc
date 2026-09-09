@@ -14,4 +14,4 @@ I got tired of relying on bots that constantly went offline or became unusable, 
 
 ## 🌿 Getting Started 🌿
 
-CheekyCharlie supports both **Application Commands** (`/`) and **Prefix Commands** (`?`).
+_CheekyCharlie supports both **Application Commands** (`/`) and **Prefix Commands** (`?`)._
