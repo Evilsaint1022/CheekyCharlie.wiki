@@ -19,3 +19,7 @@ https://github.com/NZ-Linix/dotdatabase
 
 🔗・[Support Server Invite Link](https://discord.com/invite/3gtJ33cZDH)
 
+---
+
+See [Getting Started](https://github.com/Evilsaint1022/CheekyCharlie/wiki/Getting-Started) to see how to get started and / or run the bot yourself.
+
