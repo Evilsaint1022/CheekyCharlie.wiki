@@ -13,14 +13,14 @@ You can get your Client Token and Client ID from the [Discord Developer Portal](
 
 These are the `API Keys` that we use in this project:
 
-⭐・[OPENAI](https://openai.com/api/)  
-⭐・[GROQ](https://groq.com/)  
-⭐・[TENOR](https://tenor.com/gifapi)  
-⭐・[CAT API](https://thecatapi.com/)  
-⭐・[DOG API](https://thedogapi.com/)  
-⭐・[OPENROUTER](https://openrouter.ai/)  
-⭐・[SIMPSONS API](https://thesimpsonsapi.com/)  
-⭐・[IMAGE GENERATION](https://enter.pollinations.ai/sign-in)  
+- [OPENAI](https://openai.com/api/)  
+- [GROQ](https://groq.com/)  
+- [TENOR](https://tenor.com/gifapi)  
+- [CAT API](https://thecatapi.com/)  
+- [DOG API](https://thedogapi.com/)  
+- [OPENROUTER](https://openrouter.ai/)  
+- [SIMPSONS API](https://thesimpsonsapi.com/)  
+- [IMAGE GENERATION](https://enter.pollinations.ai/sign-in)  
 
 <h3><ins>Dependencies & Running the bot</ins></h3>
   
