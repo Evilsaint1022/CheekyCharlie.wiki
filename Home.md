@@ -1,4 +1,4 @@
-✸ <h1><ins>CheekyCharlie Wiki</ins></h1>
+<h1><ins>CheekyCharlie Wiki</ins></h1>
 
 Welcome to **CheekyCharlie** - a modular Discord bot built as a fun hobby project!  
 This bot is completely open-source to promote transparency and inspire others to create their own bots.
@@ -12,7 +12,7 @@ https://github.com/NZ-Linix/dotdatabase
 〉**Currently Running on a Rasberry Pi**  
 〉**Created by Evilsaint1022 (Owner, Developer) & NZ-Linix (Owner, Developer)**  
 
-✸ <h2><ins>Support Server</ins></h2>
+<h2><ins>Support Server</ins></h2>
 
 **If you need help with the bot or the code or want to report a bug, feel free to DM us on Discord:**  
 `@evilsaint1022` & `@nz_linix`  
