@@ -1,4 +1,4 @@
-<h1><ins>Getting Started</ins></h1>
+<h1><ins>✸ Getting Started</ins></h1>
   
 _**CheekyCharlie** uses `Application` & `Prefix` commands, so type `/help` in chat to see them._  
 
