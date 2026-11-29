@@ -12,7 +12,7 @@ https://github.com/NZ-Linix/dotdatabase
 〉**Currently Running on a Rasberry Pi**  
 〉**Created by Evilsaint1022 (Owner, Developer) & NZ-Linix (Owner, Developer)**  
 
-<h2><ins>Discord Support Server</ins></h2>
+<h2><ins>✸ Support Server</ins></h2>
 
 **If you need help with the bot or the code or want to report a bug, feel free to DM us on Discord:**  
 `@evilsaint1022` & `@nz_linix`  
