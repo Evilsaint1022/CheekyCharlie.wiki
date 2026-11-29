@@ -1,4 +1,4 @@
-<h1><ins>The CheekyCharlie Wiki</ins></h1>
+<h1><ins>✸ CheekyCharlie Wiki</ins></h1>
 
 Welcome to **CheekyCharlie** - a modular Discord bot built as a fun hobby project!  
 This bot is completely open-source to promote transparency and inspire others to create their own bots.
